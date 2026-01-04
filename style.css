@@ -1,0 +1,77 @@
+:root {
+    
+    /* Primary Colors */
+    --clr-blue-200: hsl(193, 38%, 86%);
+    --clr-green-300: hsl(150, 100%, 66%);
+
+    /* Neutral Colors */
+    --clr-blue-600: hsl(217, 19%, 38%);
+    --clr-blue-900: hsl(217, 19%, 24%);
+    --clr-blue-950: hsl(218, 23%, 16%);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Manrope', sans-serif;
+}
+
+body {
+    background: var(--clr-blue-950);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.advice-card {
+    background: var(--clr-blue-900);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.advice-id {
+    color: var(--clr-green-300);
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.advice-text {
+    color: var(--clr-blue-200);
+    font-size: 28px;
+    line-height: 1.4;
+}
+
+.divider {
+    width: 100%;
+    margin-bottom: .5rem;
+    user-select: none;
+}
+
+.dice-btn {
+    background: var(--clr-green-300);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -30px;
+    cursor: pointer;
+}
+
+.dice-btn img {
+    width: 24px;
+    user-select: none;
+}
